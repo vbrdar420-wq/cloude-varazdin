@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="hr" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PET felt u interijeru: boja, geometrija i identitet prostora | Lola Acoustix</title>
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta name="description" content="Kako PET felt postaje dio arhitekture interijera? Kroz tri izvedena Lola projekta istražujemo boju, ritam, prostorne pregrade i strop povezan s rasvjetom.">
+    <link rel="canonical" href="https://lolaacoustix.com/hr/blog-pet-felt-u-interijeru-boja-geometrija.html">
+    <link rel="alternate" hreflang="hr" href="https://lolaacoustix.com/hr/blog-pet-felt-u-interijeru-boja-geometrija.html">
+    <link rel="alternate" hreflang="en" href="https://lolaacoustix.com/en/blog-pet-felt-in-interior-design.html">
+    <link rel="alternate" hreflang="de" href="https://lolaacoustix.com/de/blog-pet-filz-im-interieur.html">
+    <link rel="alternate" hreflang="x-default" href="https://lolaacoustix.com/en/blog-pet-felt-in-interior-design.html">
+
+    <script src="/vendor/tailwind.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        autex: {
+                            dark: '#1a1a1a',
+                            light: '#f5f5f5',
+                            accent: '#8b8b8b'
+                        }
+                    },
+                    transitionTimingFunction: {
+                        'expo': 'cubic-bezier(0.16, 1, 0.3, 1)',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="/vendor/fonts/inter.css">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+</head>
+
+<body class="bg-white text-slate-900 antialiased">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-500 ease-expo py-4 px-6 md:px-12 bg-white text-autex-dark shadow-sm">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="index.html" class="z-50 relative">
+                <img src="/lolaacoustix-logo.png" alt="Lola Acoustix"
+                    class="h-7 brightness-0" id="nav-logo">
+            </a>
+
+            <div class="hidden xl:flex items-center space-x-8 text-sm font-medium tracking-wide whitespace-nowrap">
+                <a href="index.html#modeli" class="hover:opacity-70 transition-opacity">Proizvodi</a>
+                <a href="projekti.html" class="hover:opacity-70 transition-opacity">Projekti</a>
+                <a href="preuzimanja.html" class="hover:opacity-70 transition-opacity">Downloads</a>
+                <a href="kalkulator.html" class="hover:opacity-70 transition-opacity">Kalkulator</a>
+                <a href="nasa-proizvodnja.html" class="hover:opacity-70 transition-opacity">Naša proizvodnja</a>
+                <a href="novosti.html" class="hover:opacity-70 transition-opacity">News</a>
+                <a href="blog.html" class="inline-flex items-center gap-1.5 border border-current/40 px-3.5 py-1 rounded-full hover:opacity-80 transition-opacity">
+                    <span class="w-1.5 h-1.5 rounded-full bg-current opacity-70 flex-shrink-0"></span>
+                    Blog
+                </a>
+            </div>
+
+            <div class="hidden xl:flex items-center space-x-6 text-sm font-medium">
+                <a href="index.html#kontakt"
+                    class="border border-current px-5 py-2 rounded-full hover:bg-autex-dark hover:text-white transition-colors duration-300">
+                    Pošalji Upit
+                </a>
+            </div>
+
+            <div class="flex items-center gap-1.5 text-sm font-medium" aria-label="Language switcher">
+                <span class="text-current" aria-current="page">HR</span>
+                <span class="text-current/30">/</span>
+                <a href="/en/blog-pet-felt-in-interior-design.html" class="text-current/60 hover:text-current transition-colors">EN</a>
+                <span class="text-current/30">/</span>
+                <a href="/de/blog-pet-filz-im-interieur.html" class="text-current/60 hover:text-current transition-colors">DE</a>
+            </div>
+
+            <button id="menu-toggle" class="xl:hidden z-50 relative focus:outline-none" aria-label="Otvori navigacijski izbornik" aria-expanded="false" aria-controls="mobile-menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16">
+                    </path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu"
+        class="fixed inset-0 z-40 bg-autex-dark text-white flex-col justify-center items-center hidden">
+        <div class="flex flex-col space-y-8 text-center text-2xl font-light">
+            <a href="index.html#modeli" class="mobile-link hover:opacity-70 transition-opacity">Proizvodi</a>
+            <a href="projekti.html" class="mobile-link hover:opacity-70 transition-opacity">Projekti</a>
+            <a href="preuzimanja.html" class="mobile-link hover:opacity-70 transition-opacity">Downloads</a>
+            <a href="kalkulator.html" class="mobile-link hover:opacity-70 transition-opacity">Kalkulator</a>
+            <a href="nasa-proizvodnja.html" class="mobile-link hover:opacity-70 transition-opacity">Naša proizvodnja</a>
+            <a href="novosti.html" class="mobile-link hover:opacity-70 transition-opacity">News</a>
+            <a href="blog.html" class="mobile-link inline-flex items-center gap-2 border border-white/40 px-5 py-1.5 rounded-full text-base hover:opacity-80 transition-opacity">
+                <span class="w-1.5 h-1.5 rounded-full bg-white opacity-70 flex-shrink-0"></span>
+                Blog
+            </a>
+            <a href="index.html#kontakt"
+                class="mobile-link border border-white px-8 py-3 text-sm tracking-widest uppercase hover:bg-white hover:text-autex-dark transition-colors">Pošalji
+                Upit</a>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="max-w-3xl mx-auto px-6 pt-32 md:pt-40">
+        <a href="blog.html" class="inline-flex items-center gap-2 text-sm font-medium text-slate-400 hover:text-slate-900 transition-colors duration-200 mb-8">
+            <svg width="12" height="12" viewBox="0 0 14 14" fill="none"><path d="M13 7H1M7 1L1 7l6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            Blog
+        </a>
+        <span class="text-xs font-medium tracking-[0.3em] uppercase text-autex-accent">Lola Acoustix / Blog 03</span>
+        <h1 class="text-3xl md:text-5xl font-bold tracking-tight text-slate-900 mt-3 leading-tight">PET felt u interijeru: kada akustični element postane dio arhitekture</h1>
+        <p class="mt-4 text-sm text-slate-500">Lola Acoustix - Arhitektura i interijeri</p>
+        <div class="mt-8 border-l-4 border-autex-dark bg-autex-light rounded-2xl p-6">
+            <p class="text-slate-700 leading-relaxed">
+                Jedan materijal može gotovo nestati u pozadini ili postati element po kojem pamtimo prostor. Pogledajte kako se PET felt uklapa u interijer kroz boju, geometriju i mjerilo.
+            </p>
+        </div>
+        <div class="mt-6 grid grid-cols-3 gap-3 md:gap-4">
+            <div class="bg-autex-light rounded-2xl p-5">
+                <p class="text-xs font-semibold tracking-[0.3em] uppercase text-slate-900">Boja</p>
+                <p class="mt-1 text-sm text-slate-500">povezuje zone</p>
+            </div>
+            <div class="bg-autex-light rounded-2xl p-5">
+                <p class="text-xs font-semibold tracking-[0.3em] uppercase text-slate-900">Ritam</p>
+                <p class="mt-1 text-sm text-slate-500">gradi mjerilo</p>
+            </div>
+            <div class="bg-autex-light rounded-2xl p-5">
+                <p class="text-xs font-semibold tracking-[0.3em] uppercase text-slate-900">Svjetlo</p>
+                <p class="mt-1 text-sm text-slate-500">mijenja doživljaj</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero image -->
+    <div class="max-w-5xl mx-auto px-6 mt-10">
+        <img loading="lazy" decoding="async" src="/blog3-hero.jpeg" alt="Lounge hotela Panorama u Prelogu sa zelenim vertikalnim oblogama od PET felta"
+            class="w-full h-auto rounded-2xl">
+    </div>
+
+    <!-- Article body -->
+    <main class="max-w-3xl mx-auto px-6 py-12 md:py-16">
+        <div class="prose-content text-slate-600 leading-relaxed">
+
+            <p class="mb-5">
+                Uđete u prostor i najprije primijetite boju. Zatim liniju koja se nastavlja preko zida, smjer stropa ili pregradu kroz koju još uvijek dopire dnevno svjetlo. Tek poslije shvatite da ti elementi imaju i akustičnu ulogu.
+            </p>
+            <p class="mb-5">
+                To je trenutak u kojem PET felt prestaje izgledati kao naknadno dodan proizvod. Postaje dio arhitektonske kompozicije: može dati ritam dugom hodniku, povezati recepciju s prostorom za sjedenje ili označiti granicu između dviju aktivnosti bez punog zida.
+            </p>
+            <p class="mb-10">
+                O materijalu i njegovim ispitanim svojstvima pisali smo u <a href="blog-sto-je-pet-felt-kako-nastaje.html" class="text-slate-900 underline hover:no-underline">prvom članku</a>. Akustiku modernih ureda obradili smo u <a href="blog-kako-se-rijesiti-buke-i-jeke-u-uredu.html" class="text-slate-900 underline hover:no-underline">drugom</a>. Ovdje nas zanima pitanje koje dolazi pred arhitekta dok je prostor još na nacrtu: kako akustični element može pripadati interijeru i kada ga gledamo, a ne samo kada ga slušamo?
+            </p>
+            <h2 class="text-2xl font-bold tracking-tight text-slate-900 mt-12 mb-4">Najprije odredite ulogu elementa</h2>
+            <p class="mb-5">
+                Prije odabira uzorka korisno je odlučiti koliko pažnje element treba privući. U jednoj prostoriji mirna obloga može povezati različite površine i pustiti da namještaj ili pogled ostanu u prvom planu. U drugoj će upravo strop ili slobodnostojeći element dati prostoru prepoznatljivo lice.
+            </p>
+            <p class="mb-5">
+                Pri projektiranju pomažu tri jednostavna pitanja: Što osoba vidi pri ulasku? Što se otkriva tek pri kretanju kroz prostor? Koji se detalj promatra izbliza, a koji s drugog kraja prostorije? Odgovori određuju mjerilo, smjer linija i količinu boje mnogo bolje nego listanje kataloga po nazivu proizvoda.
+            </p>
+            <p class="mb-10">
+                Jedan snažan potez često je dovoljan. Ako već postoji upečatljiv pod, rasvjeta ili pogled kroz veliku staklenu plohu, akustični element može biti smireniji. Kad je prostor namjerno jednostavan, ista površina može preuzeti glavnu vizualnu ulogu.
+            </p>
+            <h2 class="text-2xl font-bold tracking-tight text-slate-900 mt-12 mb-4">Boja povezuje prostor, ne samo površinu</h2>
+            <p class="mb-5">
+                Uzorak boje u ruci i velika obložena ploha ne djeluju jednako. Ton koji na malom komadu izgleda suzdržano na cijelom zidu postaje važan dio identiteta prostora. Zato boju treba gledati uz postojeće drvo, tkaninu, pod, dnevno i umjetno svjetlo.
+            </p>
+            <p class="mb-0">
+                U hotelu Panorama u Prelogu zelena se pojavljuje na lamelama recepcije i na velikoj zidnoj plohi lounge prostora. U fotografijama izvedbe taj se ton čita uz svijetli tapecirani namještaj, zavjese i tamniji pod. Ponavljanje boje povezuje dijelove hotela koji nemaju istu namjenu, a vertikalne linije daju plošnoj oblozi dubinu.
+            </p>
+            <figure class="my-10">
+                <img loading="lazy" decoding="async" src="/blog3-prelog.jpeg" alt="Zelene vertikalne obloge od PET felta u lounge prostoru hotela Panorama u Prelogu"
+                    class="w-full rounded-2xl mb-2">
+                <figcaption class="text-xs text-slate-400 text-center">Hotel Panorama, Prelog - zelene vertikalne obloge povezuju dijelove interijera. <a href="projekt-hotel-panorama-prelog.html" class="text-slate-500 underline hover:no-underline">Pogledajte projekt</a></figcaption>
+            </figure>
+            <p class="mb-5">
+                To je korisna projektantska lekcija: ne mora svaki element biti jednak da bi prostor djelovao cjelovito. Ponekad je dovoljno prenijeti jednu boju ili smjer linija s jedne točke na drugu. Boja tada postaje orijentir, a ne ukras dodan na kraju.
+            </p>
+            <p class="mb-10">
+                Prije konačne odluke vrijedi pogledati fizički uzorak na mjestu ugradnje, tijekom dana i pod rasvjetom koja će ondje zaista ostati. Vizualizacija daje smjer, ali stvarni materijal u stvarnom svjetlu donosi odluku.
+            </p>
+            <h2 class="text-2xl font-bold tracking-tight text-slate-900 mt-12 mb-4">Ritam se vidi i na zidu i u prostoru između elemenata</h2>
+            <p class="mb-5">
+                Ponavljanje istog modula stvara red. Promjena razmaka, smjera ili veličine može usmjeriti pogled i označiti prijelaz iz jedne zone u drugu. Kod PET felta geometrija ne završava na crti koju vidimo na panelu: važni su i rub, sjena te praznina između elemenata.
+            </p>
+            <p class="mb-0">
+                To se dobro vidi na realizaciji u Stuttgartu. Tamni stropni elementi daju jasan ritam iznad prostora, dok geometrijska pregrada ponavlja oblik s otvorima kroz koje pogled prolazi dalje. Izbliza je vidljiv uzorak; s udaljenosti pregrada djeluje kao jedan veći volumen. Ona označuje zonu, a prostor zadržava svjetlo i vizualnu povezanost.
+            </p>
+            <figure class="my-10">
+                <img loading="lazy" decoding="async" src="/blog3-stuttgart.jpeg" alt="Geometrijska pregrada od crnog PET felta i stropni elementi u uredu u Stuttgartu"
+                    class="w-full rounded-2xl mb-2">
+                <figcaption class="text-xs text-slate-400 text-center">Stuttgart - geometrijska pregrada i stropni elementi stvaraju zajednički ritam. <a href="projekt-stuttgart.html" class="text-slate-500 underline hover:no-underline">Pogledajte projekt</a></figcaption>
+            </figure>
+            <p class="mb-10">
+                Takav se odnos ne može procijeniti samo iz ravnog nacrta panela. Treba pogledati element u perspektivi osobe koja sjedi, osobe koja ulazi i osobe koja prolazi pokraj njega. Hoće li se uzorak čitati mirno ili vrlo gusto? Hoće li pregrada uokviriti pogled ili ga zakloniti? Ponekad pomak od nekoliko modula promijeni doživljaj cijelog prostora.
+            </p>
+            <h2 class="text-2xl font-bold tracking-tight text-slate-900 mt-12 mb-4">Strop oblikuje put kroz interijer</h2>
+            <p class="mb-5">
+                Strop najčešće gledamo usput, ali ga stalno osjećamo u mjerilu prostora. Niz linija može naglasiti smjer kretanja; veća cjelina može označiti mjesto na kojem se zadržavamo. Kada se u kompoziciju uključi rasvjeta, strop dobiva još jednu ulogu: vodi pogled i određuje atmosferu tijekom dana i navečer.
+            </p>
+            <p class="mb-0">
+                U Bakačevoj ulici u Zagrebu izveden je kazetirani akustični strop s integriranom rasvjetom. Ponavljanje polja donosi prostoriji jasno mjerilo, a svjetiljke su dio te mreže umjesto zasebnih točaka bez međusobnog odnosa. Fotografija pokazuje zašto je korisno promatrati strop zajedno sa zidovima i rasvjetom već pri razradi koncepta.
+            </p>
+            <figure class="my-10">
+                <img loading="lazy" decoding="async" src="/blog3-bakaceva.jpeg" alt="Kazetirani akustični strop od PET felta s integriranom rasvjetom u Bakačevoj ulici u Zagrebu"
+                    class="w-full rounded-2xl mb-2">
+                <figcaption class="text-xs text-slate-400 text-center">Bakačeva, Zagreb - kazetirani strop povezuje geometriju i rasvjetu. <a href="projekt-bakaceva-zagreb.html" class="text-slate-500 underline hover:no-underline">Pogledajte projekt</a></figcaption>
+            </figure>
+            <p class="mb-10">
+                U prostoru druge visine ili namjene isti raspored ne bi imao isti učinak. Zato je važnije odabrati odnos između oblika i prostora nego prenijeti gotov uzorak s jednog projekta na drugi.
+            </p>
+            <h2 class="text-2xl font-bold tracking-tight text-slate-900 mt-12 mb-4">Dobar element ostavlja mjesta drugim materijalima</h2>
+            <p class="mb-5">
+                PET felt može stajati uz staklo, drvo, beton, metal i tapecirani namještaj. S njima ne mora dijeliti teksturu ni boju. Važnije je da postoji jasna namjera: hoće li ublažiti strogu geometriju prostorije, ponoviti njezin raster ili uvesti jedan kontrast?
+            </p>
+            <p class="mb-5">
+                Posebno je važno odlučiti gdje oblik završava. Završetak uz vrata, prozor, instalaciju ili rub namještaja snažno utječe na dojam cjeline. Veliki efekt na vizualizaciji može izgubiti jasnoću ako u stvarnom prostoru nema dovoljno mjesta da se oblik pročita. Obrnuto, jednostavna obloga može izgledati vrlo promišljeno kada su njezini rubovi, spojevi i odnosi s postojećom arhitekturom dobro određeni.
+            </p>
+            <p class="mb-10">
+                Pritom ne treba svaku raspoloživu površinu pretvoriti u motiv. Mirni dijelovi prostora daju jačim elementima razlog da se istaknu. Ta ravnoteža vrijedi i za boju i za geometriju.
+            </p>
+            <h2 class="text-2xl font-bold tracking-tight text-slate-900 mt-12 mb-4">Što poslati kada želite razviti ideju?</h2>
+            <p class="mb-6">
+                Za početni razgovor s arhitektom najkorisniji je kratak opis prostora, a ne izbor gotovog modela. Dovoljno je prikupiti:
+            </p>
+            <div class="bg-autex-light rounded-2xl p-6 md:p-8 mb-8">
+                <p class="font-semibold text-slate-900 mb-5">Što pripremiti:</p>
+                <ul class="space-y-4">
+                    <li class="flex gap-3">
+                        <svg class="w-5 h-5 mt-0.5 flex-shrink-0 text-autex-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6L9 17l-5-5" /></svg>
+                        <p>tlocrt, visinu i nekoliko fotografija iz smjera iz kojeg ljudi ulaze;</p>
+                    </li>
+                    <li class="flex gap-3">
+                        <svg class="w-5 h-5 mt-0.5 flex-shrink-0 text-autex-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6L9 17l-5-5" /></svg>
+                        <p>materijale i boje koji su već određeni;</p>
+                    </li>
+                    <li class="flex gap-3">
+                        <svg class="w-5 h-5 mt-0.5 flex-shrink-0 text-autex-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6L9 17l-5-5" /></svg>
+                        <p>položaj rasvjete, vrata, prozora i važnih instalacija;</p>
+                    </li>
+                    <li class="flex gap-3">
+                        <svg class="w-5 h-5 mt-0.5 flex-shrink-0 text-autex-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6L9 17l-5-5" /></svg>
+                        <p>mjesta koja trebaju ostati vizualno mirna te ona koja smiju privući pažnju;</p>
+                    </li>
+                    <li class="flex gap-3">
+                        <svg class="w-5 h-5 mt-0.5 flex-shrink-0 text-autex-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6L9 17l-5-5" /></svg>
+                        <p>skicu, referencu ili jednostavnu rečenicu o dojmu koji prostor treba ostaviti.</p>
+                    </li>
+                </ul>
+            </div>
+            <p class="mb-10">
+                Na temelju toga lakše je razgovarati o mjerilu, boji i kompoziciji prije nego se uđe u razradu pojedinog elementa. <a href="preuzimanja-boje.html" class="text-slate-900 underline hover:no-underline">Paleta boja</a>, <a href="preuzimanja.html" class="text-slate-900 underline hover:no-underline">3D i CAD datoteke</a> i <a href="projekti.html" class="text-slate-900 underline hover:no-underline">fotografije izvedenih projekata</a> služe kao početni materijal za taj razgovor.
+            </p>
+            <h2 class="text-2xl font-bold tracking-tight text-slate-900 mt-12 mb-4">Prostor se pamti po cjelini</h2>
+            <p class="mb-5">
+                Hotel u Prelogu, ured u Stuttgartu i prostor u Bakačevoj imaju različite boje, oblike i mjerila. Zajedničko im je to što se akustični elementi mogu čitati kao dio uređenja: na jednome mjestu povezuju prostor bojom, na drugome grade geometriju, a na trećemu oblikuju strop i svjetlo.
+            </p>
+            <p class="mb-10">
+                To je najzanimljiviji trenutak u radu s PET feltom. Materijal nudi dovoljno slobode da rješenje krene od karaktera interijera. Kada projekt ima jasnu ideju, akustični element je može učiniti vidljivom.
+            </p>
+
+            <div class="border-t border-slate-200 pt-8">
+                <p class="text-slate-700">
+                    Imate prostor u razradi? Pošaljite nam tlocrt, nekoliko fotografija i svoju ideju na <a href="mailto:office@cloudpro.hr" class="text-slate-900 underline hover:no-underline">office@cloudpro.hr</a>. Pogledat ćemo koje bi oblikovno rješenje najbolje pripadalo baš tom interijeru.
+                </p>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-autex-dark text-white py-16 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+            <div>
+                <img loading="lazy" decoding="async" src="/lolaacoustix-logo.png" alt="Lola Acoustix"
+                    class="h-6 brightness-0 invert mb-6">
+                <p class="text-sm text-gray-400 leading-relaxed mb-6">Redefiniramo akustični prostor kroz besprijekoran
+                    dizajn i visoke performanse.</p>
+                <div class="space-y-2 text-sm text-gray-400">
+                    <p><a href="mailto:office@cloudpro.hr"
+                            class="hover:text-white transition-colors">office@cloudpro.hr</a></p>
+                    <p>Ulica Dragutina Rakovca 3, 42000 Varaždin</p>
+                    <p>Buzinski krči 5, 10000 Zagreb</p>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="font-semibold mb-4">Proizvodi</h3>
+                <ul class="space-y-3 text-sm text-gray-400">
+                    <li><a href="zidne-obloge.html" class="hover:text-white transition-colors">Obloge zida</a></li>
+                    <li><a href="pregrade-prostora.html" class="hover:text-white transition-colors">Pregrade prostora</a></li>
+                    <li><a href="stropni-baflesi.html" class="hover:text-white transition-colors">Stropni apsorberi</a></li>
+                    <li><a href="lampe.html" class="hover:text-white transition-colors">Rasvjeta</a></li>
+                    <li><a href="izrada-po-mjeri.html" class="hover:text-white transition-colors">PET felt elementi u namještaju</a></li>
+                    <li><a href="kalkulator.html" class="hover:text-white transition-colors">Akustički kalkulator</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="font-semibold mb-4">Tvrtka</h3>
+                <ul class="space-y-3 text-sm text-gray-400">
+                    <li><a href="nasa-proizvodnja.html" class="hover:text-white transition-colors">Naša proizvodnja</a>
+                    </li>
+                    <li><a href="pet-filc-materijal.html" class="hover:text-white transition-colors">PET felt materijal</a></li>
+                    <li><a href="index.html#boje" class="hover:text-white transition-colors">Boje</a></li>
+                    <li><a href="index.html#certifikati" class="hover:text-white transition-colors">Certifikati</a></li>
+                    <li><a href="novosti.html" class="hover:text-white transition-colors">News</a></li>
+                    <li><a href="blog.html" class="hover:text-white transition-colors">Blog</a></li>
+                    <li><a href="index.html#kontakt" class="hover:text-white transition-colors">Kontakt</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="font-semibold mb-4">Projekti i resursi</h3>
+                <ul class="space-y-3 text-sm text-gray-400">
+                    <li><a href="index.html#galerija-projekata" class="hover:text-white transition-colors">Galerija projekata</a>
+                    </li>
+                    <li><a href="projekti.html" class="hover:text-white transition-colors">Svi projekti</a></li>
+                    <li><a href="index.html#galerija" class="hover:text-white transition-colors">Naše lokacije</a></li>
+                    <li><a href="preuzimanja.html" class="hover:text-white transition-colors">Downloads</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div
+            class="max-w-7xl mx-auto border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
+            <p>&copy; 2026 Lolaacoustix. All Rights Reserved.</p>
+            <div class="flex space-x-6 mt-4 md:mt-0">
+                <a href="impressum.html" class="hover:text-white transition-colors">Impresum</a>
+                <a href="privatnost.html" class="hover:text-white transition-colors">Privacy Policy</a>
+                <a href="kolacici.html" class="hover:text-white transition-colors">Cookie Policy</a>
+                <button type="button" class="cookie-settings-link hover:text-white transition-colors" style="background:none;border:none;padding:0;font:inherit;cursor:pointer;">Obavijest o kolačićima</button>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const navbar = document.getElementById('navbar');
+            const navLogo = document.getElementById('nav-logo');
+            const menuToggle = document.getElementById('menu-toggle');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            // Mobile menu toggle
+            let menuOpen = false;
+            menuToggle.addEventListener('click', () => {
+                menuOpen = !menuOpen;
+                mobileMenu.classList.toggle('hidden', !menuOpen);
+                mobileMenu.classList.toggle('flex', menuOpen);
+                menuToggle.setAttribute('aria-expanded', String(menuOpen));
+                menuToggle.setAttribute('aria-label', menuOpen ? 'Zatvori navigacijski izbornik' : 'Otvori navigacijski izbornik');
+            });
+            document.querySelectorAll('.mobile-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    menuOpen = false;
+                    menuToggle.setAttribute('aria-expanded', 'false');
+                    menuToggle.setAttribute('aria-label', 'Otvori navigacijski izbornik');
+                    mobileMenu.classList.add('hidden');
+                    mobileMenu.classList.remove('flex');
+                });
+            });
+        });
+    </script>
+
+    <!-- Cookie consent -->
+    <div id="cookie-banner"
+        class="hidden fixed z-[60] bottom-4 left-4 right-4 md:left-6 md:right-auto md:bottom-6 md:max-w-sm bg-autex-dark text-white rounded-2xl shadow-[0_24px_48px_-20px_rgba(0,0,0,0.55)] p-6 transition-all duration-700 ease-expo translate-y-8 opacity-0">
+        <div class="flex items-start gap-3 mb-5">
+            <svg class="w-5 h-5 mt-0.5 flex-shrink-0 text-white/50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="9" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="9" cy="10" r="1" fill="currentColor" stroke="none" />
+                <circle cx="14.5" cy="8.5" r="1" fill="currentColor" stroke="none" />
+                <circle cx="15" cy="14" r="1" fill="currentColor" stroke="none" />
+                <circle cx="10" cy="15.5" r="1" fill="currentColor" stroke="none" />
+            </svg>
+            <div>
+                <p class="font-semibold text-sm mb-1.5">Obavijest o kolačićima</p>
+                <p class="text-xs text-white/60 leading-relaxed">
+                    Ne koristimo analitičke ni marketinške kolačiće. U pregledniku se sprema samo tehnički zapis da ste vidjeli ovu obavijest - više u
+                    <a href="kolacici.html" class="underline hover:text-white transition-colors">Pravila o kolačićima</a>.
+                </p>
+            </div>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-3">
+            <button id="cookie-ack" type="button"
+                class="flex-1 bg-white text-autex-dark text-xs font-medium rounded-full px-5 py-2.5 hover:opacity-90 transition-opacity">
+                Razumijem
+            </button>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            var KEY = 'lolaCookieConsent';
+            var banner = document.getElementById('cookie-banner');
+            if (!banner) return;
+
+            function show() {
+                banner.classList.remove('hidden');
+                requestAnimationFrame(function () {
+                    banner.classList.remove('translate-y-8', 'opacity-0');
+                });
+            }
+            function hide() {
+                banner.classList.add('translate-y-8', 'opacity-0');
+                setTimeout(function () { banner.classList.add('hidden'); }, 500);
+            }
+            function setConsent() {
+                localStorage.setItem(KEY, 'acknowledged');
+                hide();
+            }
+
+            document.getElementById('cookie-ack').addEventListener('click', setConsent);
+            document.querySelectorAll('.cookie-settings-link').forEach(function (link) {
+                link.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    show();
+                });
+            });
+
+            if (!localStorage.getItem(KEY)) {
+                setTimeout(show, 600);
+            }
+        })();
+    </script>
+
+</body>
+
+</html>

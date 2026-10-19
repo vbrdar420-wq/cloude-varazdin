@@ -9,6 +9,9 @@
 
 # Stare hrvatske adrese s roota -> /hr/ ekvivalenti (301)
 /blog-sto-je-pet-felt-kako-nastaje.html /hr/blog-sto-je-pet-felt-kako-nastaje.html 301
+/blog-kako-se-rijesiti-buke-i-jeke-u-uredu.html /hr/blog-kako-se-rijesiti-buke-i-jeke-u-uredu.html 301
+/blog-pet-felt-u-interijeru-boja-geometrija.html /hr/blog-pet-felt-u-interijeru-boja-geometrija.html 301
+/hr/blog-pet-felt-u-interijeru-boja-geometrija /hr/blog-pet-felt-u-interijeru-boja-geometrija.html 301
 /blog.html /hr/blog.html 301
 /cookie-policy.html /hr/kolacici.html 301
 /custom-made.html /hr/izrada-po-mjeri.html 301
